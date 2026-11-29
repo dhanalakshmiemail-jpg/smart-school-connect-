@@ -1,5 +1,7 @@
 import app from './app';
 import { env } from './config/env';
 
-// Local development only. Vercel uses api/index.js and never calls listen().
-app.listen(env.port, () => console.log(`API listening on http://localhost:${env.port}`));
+// Express entry point for Vercel and local development.
+app.listen(env.port, () => {
+  console.log(`Smart School Connect API listening on port ${env.port}`);
+});
